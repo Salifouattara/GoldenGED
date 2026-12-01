@@ -1,0 +1,1 @@
+{% for n in nodes %}{% if n.children %}<details open><summary>{{ n.folder.nom_doss }} ({{ n.count }})</summary><a href="?dossier={{ n.folder.pk }}">Ouvrir ce dossier</a>{% include 'ged/tree.html' with nodes=n.children %}</details>{% else %}<a href="?dossier={{ n.folder.pk }}"><i class="bi bi-folder"></i> {{ n.folder.nom_doss }} ({{ n.count }})</a>{% endif %}{% endfor %}

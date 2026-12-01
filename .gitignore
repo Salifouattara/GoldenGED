@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.sqlite3
+private_media/
+staticfiles/
+.local-secret

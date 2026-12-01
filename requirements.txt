@@ -1,0 +1,5 @@
+Django>=5.2.8,<5.3
+Pillow>=11
+reportlab>=4
+psycopg[binary]>=3.2
+waitress>=3.0

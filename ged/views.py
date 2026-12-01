@@ -188,6 +188,7 @@ def stream(version,download):
     except FileNotFoundError:
         raise Http404
     response=FileResponse(handle,as_attachment=download,filename=version.nom_fichier_origine,content_type=version.type_mime)
+    response["X-Frame-Options"]="SAMEORIGIN"
     response["Cache-Control"]="private, no-store"
     response["Content-Security-Policy"]="sandbox; frame-ancestors 'self'"
     return response
